@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Vintage Color Palette - 70s Style -->
+
+    <!-- Beige Tones -->
+    <color name="vintage_beige">#F5F5DC</color>
+    <color name="vintage_beige_light">#FAFAF2</color>
+    <color name="vintage_beige_dark">#E6E6D1</color>
+
+    <!-- Green Tones -->
+    <color name="vintage_green">#556B2F</color>
+    <color name="vintage_green_light">#8FBC8F</color>
+    <color name="vintage_green_dark">#228B22</color>
+
+    <!-- Orange Tones -->
+    <color name="vintage_orange">#D2691E</color>
+    <color name="vintage_orange_light">#FF8C00</color>
+    <color name="vintage_orange_dark">#A0522D</color>
+
+    <!-- Additional Colors -->
+    <color name="vintage_red">#CD5C5C</color>
+    <color name="vintage_brown">#8B4513</color>
+    <color name="vintage_gold">#DAA520</color>
+
+    <!-- System Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+</resources>

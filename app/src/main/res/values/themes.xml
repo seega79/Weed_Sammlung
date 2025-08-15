@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/vintage_green</item>
+        <item name="colorPrimaryVariant">@color/vintage_green_dark</item>
+        <item name="colorOnPrimary">@color/vintage_beige</item>
+        <item name="colorSecondary">@color/vintage_orange</item>
+        <item name="colorSecondaryVariant">@color/vintage_orange_dark</item>
+        <item name="colorOnSecondary">@color/vintage_beige</item>
+        <item name="android:colorBackground">@color/vintage_beige</item>
+        <item name="colorOnBackground">@color/vintage_green</item>
+        <item name="colorSurface">@color/vintage_beige_light</item>
+        <item name="colorOnSurface">@color/vintage_green</item>
+        <item name="android:fontFamily">@font/chicle</item>
+        <item name="android:statusBarColor">@color/vintage_green</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/vintage_green</item>
+    </style>
+
+    <!-- Vintage Button Style -->
+    <style name="VintageButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/vintage_beige</item>
+        <item name="android:fontFamily">@font/chicle</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:elevation">4dp</item>
+        <item name="backgroundTint">@color/vintage_green</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Small Vintage Button Style -->
+    <style name="VintageButtonSmall" parent="VintageButton">
+        <item name="android:textSize">12sp</item>
+        <item name="android:minHeight">36dp</item>
+    </style>
+
+    <!-- Vintage AlertDialog Theme -->
+    <style name="VintageAlertDialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="colorPrimary">@color/vintage_green</item>
+        <item name="colorSecondary">@color/vintage_orange</item>
+        <item name="android:colorBackground">@color/vintage_beige</item>
+        <item name="colorOnSurface">@color/vintage_green</item>
+        <item name="android:fontFamily">@font/chicle</item>
+    </style>
+
+    <!-- Vintage TextInputLayout Style -->
+    <style name="VintageTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/vintage_green</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="boxStrokeWidthFocused">3dp</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+        <item name="hintTextColor">@color/vintage_green</item>
+        <item name="android:textColorHint">@color/vintage_green_light</item>
+        <item name="boxBackgroundColor">@color/vintage_beige_light</item>
+    </style>
+
+</resources>
